@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PARAKLETOS</string>
+    <string name="library">Library</string>
+    <string name="study">Study</string>
+    <string name="library_empty">No authorized Scripture edition is installed.</string>
+    <string name="study_empty">Scripture study becomes available after an approved edition is installed.</string>
+</resources>

@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="ug.co.parakletos.storageprobe.pfc707e936468"
+    android:versionCode="1"
+    android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="26"
+        android:targetSdkVersion="34" />
+    <application android:label="PARAKLETOS SQLite Test"
+        android:debuggable="true"
+        android:allowBackup="false" />
+    <instrumentation
+        android:name="ug.co.parakletos.storageprobe.StorageProbe"
+        android:targetPackage="ug.co.parakletos.storageprobe.pfc707e936468" />
+</manifest>

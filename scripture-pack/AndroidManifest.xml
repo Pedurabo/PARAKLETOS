@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="ug.co.parakletos.fullprobe.pefb0b05f2df8"
+    android:versionCode="1"
+    android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="26"
+        android:targetSdkVersion="34" />
+    <application android:label="PARAKLETOS Full Corpus Test"
+        android:debuggable="true"
+        android:allowBackup="false" />
+    <instrumentation
+        android:name="ug.co.parakletos.fullprobe.FullCorpusProbe"
+        android:targetPackage="ug.co.parakletos.fullprobe.pefb0b05f2df8" />
+</manifest>

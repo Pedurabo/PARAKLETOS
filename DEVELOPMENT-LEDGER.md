@@ -14,3 +14,10 @@
 - Android 0.5.0-beta.2 build 21 submission reported; source and physical acceptance evidence require reconciliation. Google Play review deferred by user.
 
 Next: PK-SYNC-01. No local tests or builds repeated by this documentation update.
+
+## PK-SYNC-03 — accepted 2026-12-30 (user-reported local evidence)
+- Three branch heads and three worktrees preserved; 169 worktree files, 14 universal reader files, six governance documents verified. Zero universal or reference differences, source changes, builds, repeated tests, pushes or additional cost.
+- Bundle SHA256: 51212A6134E03B329CAF4D8E66402BCD4A4E5486A586FFE9CE7C5A111071A950.
+- Local beta 7324891f87abfd04345b9cad11f037352f313bdf contains main and recovery histories. Remote ancestry and latest release source parity remain unverified; local DNS unavailable.
+- PK-CROSS-06A-R2 portable corpus validated; PK-CROSS-06B authorization contract captured (not distribution permission); PK-CROSS-06C-R1 existing functional reader validated; public HTTPS route reported verified from OMEN.
+- Original local docs/ROADMAP.md and docs/VISIONBOARD.md recovered. Original milestones PK-UX-04E through 04I and PK-LANG-01 through 08 take precedence over provisional reconstruction. Do not repeat preservation.

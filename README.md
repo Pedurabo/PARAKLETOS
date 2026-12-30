@@ -26,3 +26,17 @@ The 0.2.6-dev reader was exercised on an Android 14 emulator, including chapter
 selection and resume, Search, Saved and reading settings. All eight ReaderDisplayProbe
 checks passed. Physical acceptance of this version and approved artwork integration
 remain pending. The development app is not a production release.
+
+## Project governance and current status
+
+The development instructions above describe the published 0.2.6-dev source, not the later reported Android 0.5.0-beta.2 build 21. Local source parity and acceptance evidence remain to be reconciled. Google Play review is deferred from current engineering work.
+
+- [Vision board](VISIONBOARD.md)
+- [Roadmap](ROADMAP.md)
+- [Development ledger](DEVELOPMENT-LEDGER.md)
+- [Progress report](PROGRESS-REPORT.md)
+- [Engineering standards](ENGINEERING.md)
+- [Scripture rights](SCRIPTURE-RIGHTS.md)
+- [Cross-platform status](CROSS-PLATFORM.md)
+
+Next milestone: PK-SYNC-01, local repository and evidence reconciliation. Governance documents are provisional reconstructions pending recovery of original local records.

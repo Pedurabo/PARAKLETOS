@@ -28,3 +28,9 @@ Next: PK-SYNC-01. No local tests or builds repeated by this documentation update
 - Baseline beta HEAD 7324891f87abfd04345b9cad11f037352f313bdf. New files untracked; no source commit or push. Unrelated release-engineering/Sign-Reader.ps1 remains untracked and must be preserved separately.
 - No actual translations acquired, distribution rights granted, NIV permission verified, runtime integration or existing contract reconciliation. No Android builds or historical tests repeated.
 - Next: PK-UX-04E-R2, reconcile existing authorization contract and integrate without duplicating accepted work.
+
+## PK-UX-04E-R2 — utility accepted 2026-12-30 14:32 EAT (user-reported local execution)
+- CONTRACT_UTILITY_ACCEPTED_DISCOVERY_PENDING: 12/12 targeted tests, 60 protected files, zero source and backup differences, two new files, zero cost. R1 preserved; combined R1/R2 historical tests 29/29.
+- tools/Parakletos.AuthorizationContract.psm1 SHA256 14D9B0FBA34BD4F8D6DA8BAB6C6249D84CD446916EA87DC3684E35DD1EB1F020.
+- Zero contract candidates discovered or inspected. Semantic mapping, contract reconciliation, runtime integration and actual acquisition remain incomplete. No distribution permission granted. No builds, repeated tests, source commits or pushes.
+- Next: recover original PK-CROSS-06B artifact paths from acceptance record and inspect actual contract format; do not create another competing authorization utility.

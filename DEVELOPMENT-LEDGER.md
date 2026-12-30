@@ -21,3 +21,10 @@ Next: PK-SYNC-01. No local tests or builds repeated by this documentation update
 - Local beta 7324891f87abfd04345b9cad11f037352f313bdf contains main and recovery histories. Remote ancestry and latest release source parity remain unverified; local DNS unavailable.
 - PK-CROSS-06A-R2 portable corpus validated; PK-CROSS-06B authorization contract captured (not distribution permission); PK-CROSS-06C-R1 existing functional reader validated; public HTTPS route reported verified from OMEN.
 - Original local docs/ROADMAP.md and docs/VISIONBOARD.md recovered. Original milestones PK-UX-04E through 04I and PK-LANG-01 through 08 take precedence over provisional reconstruction. Do not repeat preservation.
+
+## PK-UX-04E-R1 — accepted 2026-12-30 14:29 EAT (user-reported local execution)
+- EDITION_INTEGRITY_GATE_ACCEPTED: 17/17 synthetic regression tests, 57 protected source files, zero differences, two new implementation files, zero cost.
+- tools/Parakletos.EditionAuthorization.psm1 SHA256 F26F18C01E090C236CEA17090C95432E2AA3B03824CFB8F7935A191B8E5C8FA8; companion tools/Test-EditionAuthorization.ps1.
+- Baseline beta HEAD 7324891f87abfd04345b9cad11f037352f313bdf. New files untracked; no source commit or push. Unrelated release-engineering/Sign-Reader.ps1 remains untracked and must be preserved separately.
+- No actual translations acquired, distribution rights granted, NIV permission verified, runtime integration or existing contract reconciliation. No Android builds or historical tests repeated.
+- Next: PK-UX-04E-R2, reconcile existing authorization contract and integrate without duplicating accepted work.

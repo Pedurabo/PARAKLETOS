@@ -1,0 +1,3 @@
+# Engineering standards
+
+Inspect before changing. Use complete inline Windows PowerShell 5.1 workflows, verified backups, targeted validation and rollback. Preserve accepted milestones and original governance. Test Android on physical Samsung Galaxy S20 when changes warrant it. Publish validated changes to Git. Never commit signing keys, credentials, restricted Scripture assets or private study data. Zero additional expenditure. Use deterministic baselines and smallest reliable changes; add AI only when justified, with source-grounded evaluation and explicit uncertainty. Distinguish reported, verified and production-approved outcomes.
